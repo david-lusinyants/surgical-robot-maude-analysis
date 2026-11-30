@@ -3,9 +3,9 @@
 An analysis of FDA MAUDE adverse event reports for surgical robots (product code NAY, almost entirely Intuitive Surgical's da Vinci system), compared with all other medical devices.
 
 **Interactive dashboard:** [Tableau Public](https://public.tableau.com/app/profile/david.lusinyants/viz/MAUDEProject/Surgicalrobotreportswhatchangedandwhatwecantsay)
-**Written report:** [05_Final_Report/Surgical_Robot_Report.pdf] 
 
-(05_Final_Report/Surgical_Robot_Report.pdf)
+**Written report:** [Surgical_Robot_Report.pdf](05_Final_Report/Surgical_Robot_Report.pdf)
+
 
 ## Key findings
 
